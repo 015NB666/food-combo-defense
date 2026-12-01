@@ -4,8 +4,8 @@
 ![Rank](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/015NB666/food-combo-defense/rank.svg)
 ![Reward](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/015NB666/food-combo-defense/reward.svg)
 
-Entry for make.fun bounty [Defend Your Weirdest Food Combo in One Line](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870).
+This is my entry for the make.fun bounty [Defend Your Weirdest Food Combo in One Line](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870).
 
-`main.py` writes one line defending a strange food pairing to `/output/entry.txt`. The content lives in `entry.txt` and is copied verbatim, so two runs produce byte-identical output.
+`main.py` reads the one-line defense out of `entry.txt` and writes it to `/output/entry.txt`, exactly as written. Because nothing is generated at run time, running it twice always produces the same bytes.
 
 > Pickles in a milkshake: the brine cuts the sweet, the crunch breaks the cream, and the salt makes the vanilla taste like it means it.
