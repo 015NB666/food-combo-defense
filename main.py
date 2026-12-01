@@ -19,7 +19,8 @@ def validate(text: str) -> str:
     break the format. The check runs on every invocation, so a bad
     entry.txt fails loudly instead of submitting a bad line. The
     defense must argue the pairing on flavor logic, not just name it,
-    so the entry works through brine, crunch and salt in that order.
+    so the entry works through brine, crunch and salt in that order —
+    each clause answers a different objection a skeptic would raise.
     """
     line = text.strip()
     if not line:
